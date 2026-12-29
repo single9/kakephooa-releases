@@ -32,6 +32,11 @@ services:
     image: kakephooa:local
     container_name: kakephooa-app
     restart: unless-stopped
+    # 每條連線使用一個檔案描述元；Docker 預設的上限 1024 在連線多時不足。
+    ulimits:
+      nofile:
+        soft: 65536
+        hard: 65536
     volumes:
       - ./config.toml:/app/config.toml:ro
       - data:/app/data

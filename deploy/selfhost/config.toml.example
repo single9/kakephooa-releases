@@ -14,6 +14,7 @@ public_url = "http://127.0.0.1:8080" # address this machine is reached at, inclu
 secure_cookies = false               # true only when a reverse proxy in front serves HTTPS
 # trust_proxy = false                # true only when behind a reverse proxy that sets X-Forwarded-For
 # update_check_enabled = true        # false stops the daily check for a newer version
+# live_max_connections = 500         # connections that keep open pages up to date; 0 turns live updates off
 # default_language = "zh-TW"         # zh-TW or en; used when a visitor's browser gives no language
 
 [auth]
